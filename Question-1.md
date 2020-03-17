@@ -4,7 +4,7 @@
 **_from with some frequency. The table may need to be “sharded” without impacting the use of the software. How_**
 **_would you solve this problem? If there is a better solution, what would that be?_**
 
-Given, l there is no much information on the table but assuming the table has no significant relationships and the schema on the table can be altered, the options to scale the table either by sharding or horizontal scale could be achievable.
+Given there is no much information on the table but assuming the table has no significant relationships and the schema on the table can be altered, the options to scale the table either by sharding or horizontal scale could be achievable.
 
 ## Sharding
 
